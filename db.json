@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "role": "admin",
+      "permissions": [
+        "view_dashboard",
+        "view_products",
+        "edit_product",
+        "delete_product"
+      ]
+    },
+    {
+      "id": "2",
+      "username": "manager",
+      "password": "1234567",
+      "role": "manager",
+      "permissions": ["view_dashboard", "view_products", "edit_product"]
+    },
+    {
+      "id": "3",
+      "username": "user",
+      "password": "12345678",
+      "role": "user",
+      "permissions": ["view_dashboard", "view_products"]
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Iphone16",
+      "price": 9999
+    },
+    {
+      "id": "2",
+      "name": "Iphone15",
+      "price": 899
+    },
+    {
+      "id": "3",
+      "name": "Iphone14",
+      "price": 799
+    },
+    {
+      "id": "4",
+      "name": "Iphone13",
+      "price": 699
+    },
+    {
+      "id": "5",
+      "name": "Iphone12",
+      "price": 599
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
